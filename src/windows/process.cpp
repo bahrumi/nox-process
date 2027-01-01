@@ -2,7 +2,7 @@
 #define WIN32_LEAN_AND_MEAN
 #endif
 #include <windows.h>
-#include <process.hpp>
+#include <nox/process.hpp>
 
 namespace nox::process{
     result execute(const std::string& executable, const std::vector<std::string>& arguments){

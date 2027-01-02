@@ -6,7 +6,7 @@
 
 namespace nox::process{
     result execute(const std::string& executable, const std::vector<std::string>& arguments){
-        Process::Result result;
+        process::result result;
         result.exit_code = -1;
         result.output_text = "";
 
